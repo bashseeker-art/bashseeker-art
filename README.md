@@ -53,7 +53,7 @@ Core Areas of Interest
 
 | Case study | What the reviewer will learn |
 |---|---|
-| [Authentication Alert Investigation](./case-studies/01-authentication-alert-investigation/README.md) | Investigate Windows 4624/4625/4770 events with KQL and document conclusions. |
+| [Authentication Alert Investigation](https://github.com/bashseeker-art/Authentication-Alert-Investigation) | Investigate Windows 4624/4625/4770 events with KQL and document conclusions. |
 | [Defender Endpoint Triage](./case-studies/02-defender-endpoint-triage/README.md) | Review endpoint alerts, collect permitted evidence, determine disposition and escalation. |
 | [Sentinel Automation Playbook](https://github.com/bashseeker-art/Sentinel-Automation-Playbook) | Document incident-created triggers, ownership routing, testing and safeguards. |
 | [SOC Monitoring Dashboard](./case-studies/04-soc-monitoring-dashboard/README.md) | Create workbook queries, explain metrics and record validation results. |
