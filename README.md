@@ -4,7 +4,7 @@
 <h1 align="center">Hi, I'm Bashiru Raji</h1>
 
 <h3 align="center">
-Cybersecurity Analyst | IAM | Cloud Security | Vulnerability Management | Detection Engineering
+Cybersecurity Analyst | GRC | Third-Party Risk | IAM | Cloud Security | Vulnerability Management | Detection Engineering
 </h3>
 
 <p align="center">
