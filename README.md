@@ -57,6 +57,10 @@ Core Areas of Interest
 | [Defender Endpoint Triage](./case-studies/02-defender-endpoint-triage/README.md) | Review endpoint alerts, collect permitted evidence, determine disposition and escalation. |
 | [Sentinel Automation Playbook](./case-studies/03-sentinel-automation-playbook/README.md) | Document incident-created triggers, ownership routing, testing and safeguards. |
 | [SOC Monitoring Dashboard](./case-studies/04-soc-monitoring-dashboard/README.md) | Create workbook queries, explain metrics and record validation results. |
+| [Joiner-Mover-Leaver Workflow](./case-studies/01-authentication-alert-investigation/README.md) | Documented authorized provisioning, changes and deprovisioning with approval and closure evidence. |
+| [Quarterly Access Review](./case-studies/01-authentication-alert-investigation/README.md) | Reviewed entitlements, flag exceptions, record owner decisions and closure evidence. |
+| [RBAC & Least Privilege](./case-studies/01-authentication-alert-investigation/README.md) | Implemented an entitlement matrix and validate group/role assignment. |
+| [AD and Entra ID Administration](./case-studies/01-authentication-alert-investigation/README.md) | Documented identity configuration, GPOs and secure access controls. |
 ---
 
 # 🛡 Cybersecurity Portfolio
