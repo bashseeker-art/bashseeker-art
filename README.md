@@ -59,7 +59,7 @@ Core Areas of Interest
 | [SOC Monitoring Dashboard](./case-studies/04-soc-monitoring-dashboard/README.md) | Create workbook queries, explain metrics and record validation results. |
 | [Joiner-Mover-Leaver Workflow](https://github.com/bashseeker-art/Joiner-Mover-Leaver-Workflow/tree/main) | Documented authorized provisioning, changes and deprovisioning with approval and closure evidence. |
 | [Quarterly Access Review](./case-studies/01-authentication-alert-investigation/README.md) | Reviewed entitlements, flag exceptions, record owner decisions and closure evidence. |
-| [RBAC & Least Privilege](./case-studies/01-authentication-alert-investigation/README.md) | Implemented an entitlement matrix and validate group/role assignment. |
+| [RBAC & Least Privilege](https://github.com/bashseeker-art/RBAC-Least-Privilege/tree/main) | Implemented an entitlement matrix and validate group/role assignment. |
 | [AD and Entra ID Administration](./case-studies/01-authentication-alert-investigation/README.md) | Documented identity configuration, GPOs and secure access controls. |
 ---
 
